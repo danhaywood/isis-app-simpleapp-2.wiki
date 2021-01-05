@@ -9,7 +9,7 @@ see link:https://apache-isis-committers.github.io/isis-nightly/docs/latest/start
 
 . Figure out from the code what's happening here.
 
-. Make a change to allow '!' to be allowed.
+. Make a change to the code so that '!' is allowed in the name.  Check your changes by running the app.
 
 . run the tests from the command line - what happens?
 

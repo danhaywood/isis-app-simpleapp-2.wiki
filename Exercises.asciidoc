@@ -14,3 +14,6 @@ see link:https://apache-isis-committers.github.io/isis-nightly/docs/latest/start
 . run the tests from the command line - what happens?
 
 . fix the tests.
+
+. suppose that a brand new character (eg '#'), is no longer allowed in the name.  Make the necessary changes to both code and tests for this.
+

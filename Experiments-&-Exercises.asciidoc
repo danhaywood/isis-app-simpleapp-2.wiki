@@ -24,17 +24,17 @@ see link:https://apache-isis-committers.github.io/isis-nightly/docs/latest/start
 
 == Refactoring to an actual domain object
 
-. change the 'SimpleObject' class to 'Customer'
+. change the `SimpleObject` class to `Customer`
 +
 Check that the tests still pass.
 
-. change the 'SimpleObjects' class to 'Customers'
+. change the `SimpleObjects` class to `Customers`
 +
 Check that the tests still pass.
 
-. change the icon for 'SimpleObject' to something more meaningful
+. change the icon for `Customer` to something more meaningful
 
-. change the layout of Customer, so that the notes are on the right hand side.
+. change the layout of `Customer`, so that the `notes` are on the right hand side.
 
 
 

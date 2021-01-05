@@ -1,0 +1,24 @@
+== About this repo
+
+This is a copy of github.com/apache/isis-app-simpleapp.  
+
+
+== Exercises etc.
+
+. Run the app from within IntelliJ
++
+see link:https://apache-isis-committers.github.io/isis-nightly/docs/latest/starters/simpleapp.html#running-from-within-the-ide[Apache Isis docs]
+
+. Using the app, run in fixtures, navigate to the first object and change its name
+
+. Try modifying a name with '!' - what happens?
+
+. Figure out from the code what's happening here.
+
+. Make a change to allow '!' to be allowed.
+
+. run the tests from the command line - what happens?
+
+. fix the tests.
+
+

@@ -17,3 +17,19 @@ see link:https://apache-isis-committers.github.io/isis-nightly/docs/latest/start
 
 . suppose that a brand new character (eg '#'), is no longer allowed in the name.  Make the necessary changes to both code and tests for this.
 
+== Refactoring to an actual domain object
+
+. change the 'SimpleObject' class to 'Customer'
++
+Check that the tests still pass.
+
+. change the 'SimpleObjects' class to 'Customers'
++
+Check that the tests still pass.
+
+. change the icon for 'SimpleObject' to something more meaningful
+
+. change the layout of Customer, so that the notes are on the right hand side.
+
+
+

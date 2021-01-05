@@ -36,5 +36,11 @@ Check that the tests still pass.
 
 . change the layout of `Customer`, so that the `notes` are on the right hand side.
 
+. update the BDD specs so that they read correctly
 
+== BDD
+
+. write a new BDD spec to capture the rules around invalid names
+
+. write some glue to verify this spec.
 

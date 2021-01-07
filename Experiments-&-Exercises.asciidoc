@@ -34,29 +34,49 @@ Check that the tests still pass.
 
 . Run the app, see what else needs to be renamed
 +
-.. fix the layout.
+.. rename the layout for Customer.
 .. rename the icon.
+.. fix up the menubar
+.. Fix up objectTypes
 
 . change the icon for `Customer` to something more meaningful
 
 . change the layout of `Customer`, so that the `notes` are on the right hand side.
+
+. update the title for `Customer`.
 
 . update the BDD specs so that they read correctly
 
 == Rename property
 
 . Rename ``Customer``'s `name` property to `lastName`
-
-* Add a new `firstName` property, make it optional
 +
-update the layout
+.. (attempt to) run.
+.. Fix up the `Customers` repo also (`QCustomer`).
+.. check tests pass; fix any issues
 
-* modify the fixture data
+. Add a new `firstName` property, make it optional
++
+.. update the layout.
+.. update the title (accounting for fact that `firstName` might be null).
+.. run the app, check that the title updates correctly when a `firstName` is provided
+
+. write a unit test for the title method.
+
+. modify `updateName` action to update both the `firstName` and `lastName`.
++
+change the prompt style.
+
+. modify the fixture data
 +
 Make it more realistic for names
  
 
-
 == Subscribers
 
-* Use a subscriber to implement the name check rule
+. Use a subscriber to implement the name check rule
+
+== Spring
+
+. Enable the actuator
+

@@ -38,9 +38,17 @@ Check that the tests still pass.
 
 . update the BDD specs so that they read correctly
 
-== BDD
+== Rename property
 
-. write a new BDD spec to capture the rules around invalid names
+. Rename ``Customer``'s `name` property to `lastName`
 
-. write some glue to verify this spec.
+* Add a new `firstName` property, make it optional
++
+update the layout
+
+* modify the fixture data
++
+Make it more realistic for names
+ 
+
 

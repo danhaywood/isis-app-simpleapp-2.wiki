@@ -73,7 +73,11 @@ Check that the tests still pass.
 
 . modify `updateName` action to update both the `firstName` and `lastName`.
 +
-change the prompt style.
+.. change the prompt style.
+.. ensure defaults are provided correctly.
+.. associate with panel.
+
+. convert `updateName` to a mixin action
 
 . modify the fixture data
 +

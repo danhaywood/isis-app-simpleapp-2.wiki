@@ -47,6 +47,12 @@ Check that the tests still pass.
 
 . update the BDD specs so that they read correctly
 
+== Default fixture data
+
+. Use `application.yml` to run an initial fixture script
+
+. Change to specify using the command line instead.
+
 == Rename property
 
 . Rename ``Customer``'s `name` property to `lastName`
@@ -55,11 +61,13 @@ Check that the tests still pass.
 .. Fix up the `Customers` repo also (`QCustomer`).
 .. check tests pass; fix any issues
 
-. Add a new `firstName` property, make it optional
+. Add a new `firstName` property, make it optional using `@Column(allowsNull="true"); beware `@Name` annotation
 +
 .. update the layout.
 .. update the title (accounting for fact that `firstName` might be null).
-.. run the app, check that the title updates correctly when a `firstName` is provided
+.. run the app
+... check that the property can be edited
+... check that the title updates correctly when a `firstName` is provided
 
 . write a unit test for the title method.
 
@@ -70,7 +78,8 @@ change the prompt style.
 . modify the fixture data
 +
 Make it more realistic for names
- 
+
+. Check database
 
 == Subscribers
 

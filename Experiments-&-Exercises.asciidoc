@@ -32,6 +32,11 @@ Check that the tests still pass.
 +
 Check that the tests still pass.
 
+. Run the app, see what else needs to be renamed
++
+.. fix the layout.
+.. rename the icon.
+
 . change the icon for `Customer` to something more meaningful
 
 . change the layout of `Customer`, so that the `notes` are on the right hand side.
@@ -52,3 +57,6 @@ Make it more realistic for names
  
 
 
+== Subscribers
+
+* Use a subscriber to implement the name check rule
